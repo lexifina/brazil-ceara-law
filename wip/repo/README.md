@@ -39,7 +39,7 @@ address that cannot exist; the committer is always Lexifina.
 
 ## Limits
 
-Not a complete history: an altered act starts at its text in force; an altered act whose notes cite no date is left out. The text is not the official version: only the Diário Oficial do Estado is authoritative. Text after the last article (place, date, signatures, annexes) stays in the last article's file.
+Not a complete history: an altered act starts at its text in force. Of the 374 Lei Complementar pages the ementário links, 345 are in: 8 answered "not found", 12 carry no recognisable heading (number and date), 7 are altered with notes that cite no date, and 2 are a duplicate page or an empty one. The text is not the official version: only the Diário Oficial do Estado is authoritative. Text after the last article (place, date, signatures, annexes) stays in the last article's file.
 
 ## Licence
 
