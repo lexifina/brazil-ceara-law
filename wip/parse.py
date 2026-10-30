@@ -21,7 +21,7 @@ BLOCK = {'p', 'div', 'br', 'tr', 'li', 'table', 'tbody', 'thead', 'ul', 'ol', 'c
          'h4', 'h5', 'h6'}
 VOID = {'br', 'img', 'meta', 'link', 'hr', 'input', 'col', 'area', 'base', 'wbr'}
 NOTE = re.compile(r'\(\s*(?:Nova\s+reda|Reda[çc]|Acresc|Revogad|Inclu[íi]d|Alterad|Renumerad|Suprimid|Vide\b|Vig[êe]n|'
-                  r'Regulamentad|Modificad|Declarad|Suspens|Ver\b|Vetad|Efic[áa]cia|Derrogad|Transformad|Prorrogad)'
+                  r'Regulamentad|Modificad|Declarad|Suspens|Ver\b|Efic[áa]cia|Derrogad|Transformad|Prorrogad)'
                   r'(?:[^()]|\([^()]*\))*\)', re.I)
 BOILER = re.compile(r'^(?:VOLTAR|O texto desta Lei n[ãa]o substitui o publicado no Di[áa]rio Oficial\.?)$', re.I)
 

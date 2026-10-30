@@ -18,7 +18,7 @@ from br_lib import letters_check  # noqa: E402
 TOKEN = re.compile(r'<(/?)([a-zA-Z][a-zA-Z0-9:]*)((?:[^>"\']|"[^"]*"|\'[^\']*\')*)>|([^<]+)', re.S)
 VOIDS = ('br', 'img', 'meta', 'link', 'hr', 'input', 'col', 'area', 'base', 'wbr')
 NOTES = re.compile(r'\(\s*(?:Nova\s+reda|Reda[çc]|Acresc|Revogad|Inclu[íi]d|Alterad|Renumerad|Suprimid|Vide\b|Vig[êe]n|'
-                   r'Regulamentad|Modificad|Declarad|Suspens|Ver\b|Vetad|Efic[áa]cia|Derrogad|Transformad|Prorrogad)'
+                   r'Regulamentad|Modificad|Declarad|Suspens|Ver\b|Efic[áa]cia|Derrogad|Transformad|Prorrogad)'
                    r'(?:[^()]|\([^()]*\))*\)', re.I)
 NOTICE = re.compile(r'(?im)^\s*(?:VOLTAR|O texto desta Lei n[ãa]o substitui o publicado no Di[áa]rio Oficial\.?)\s*$')
 
