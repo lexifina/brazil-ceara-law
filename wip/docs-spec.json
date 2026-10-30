@@ -1,0 +1,15 @@
+{
+ "name": "Ceará",
+ "full": "the State of Ceará (Estado do Ceará)",
+ "code": "BR-CE",
+ "slug": "brazil-ceara",
+ "publisher": "Assembleia Legislativa do Estado do Ceará (ALECE)",
+ "site": "ALECE, ementário de Leis Complementares",
+ "site_url": "https://www2.al.ce.gov.br/legislativo/ementario/lc.htm",
+ "holds": "| Folder | Act | Versions |\n| --- | --- | ---: |\n| `lc-<year>-<number>/` | the Leis Complementares on the ALECE ementário | 1 each |\n\n**Partial:** the Constituição Estadual is not in yet (ALECE publishes it as a typeset PDF book), nor ordinary Leis; the history may still gain earlier commits. An act ALECE shows no alteration for is given **as enacted**, credited to the act itself. An altered act is given **only as its text in force**, credited to ALECE as the oldest version available: the wordings in between are not reconstructed yet, so no earlier version is shown rather than a wrong one.",
+ "dates": "An unaltered act is dated by its publication in the Diário Oficial do Estado as its page states it (Ceará laws almost always take effect on publication). An altered act's text in force is dated by the latest date among the alterations ALECE's notes cite (\"(Nova redação dada pela ...)\", \"(Acrescido pela ...)\", \"(Revogado pela ...)\"); \"Vide\" notes do not date a version. Commits are at noon in Fortaleza.",
+ "built": "Each page becomes one file per Art.; headings of the Títulos, Capítulos and Seções stand above the first article under them; `000-titulo.md` holds the title, the ementa and the preamble. For the text in force, the earlier wordings the page strikes through and ALECE's alteration notes in parentheses are left out, as are the page's \"VOLTAR\" link and its notice that the text does not replace the Diário Oficial. Tables are one line per row, with cells separated by ` | `.",
+ "limits": "Not a complete history: an altered act starts at its text in force; an altered act whose notes cite no date is left out. The text is not the official version: only the Diário Oficial do Estado is authoritative. Text after the last article (place, date, signatures, annexes) stays in the last article's file.",
+ "build": "built: the Leis Complementares of Ceará, from the ALECE ementário",
+ "terms": "- The ALECE site footer reads \"© Assembleia Legislativa do Estado do Ceará. Todos os direitos reservados.\" That notice covers the site; the texts of laws are excluded from copyright by Lei 9.610/1998 art. 8 IV, quoted above.\n"
+}
