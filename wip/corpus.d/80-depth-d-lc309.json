@@ -16,19 +16,6 @@
    "notes": "Article 1 repeal and article 2 commencement."
   }
  ],
- "laws": {
-  "lc-2025-349": {
-   "label": "Lei Complementar n.º 349, de 14.02.2025",
-   "title": "Revoga dispositivo da Lei Complementar n.º 309, de 10 de julho de 2023",
-   "kind": "law",
-   "enacted": "2025-02-14",
-   "published": "2025-02-14",
-   "url": "https://www2.al.ce.gov.br/legislativo/ementario/lc349.htm",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  }
- },
  "acts": [
   {
    "slug": "lc-2023-309",
