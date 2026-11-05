@@ -1,0 +1,201 @@
+{
+ "corrects": "20-lc-05.json",
+ "laws": {
+  "lc-2026-380": {
+   "label": "Lei Complementar nº 380, de 01.04.2026",
+   "title": "ALTERA A LEI COMPLEMENTAR N.º 268, DE 10 DE DEZEMBRO DE 2021, QUE CRIA GRATIFICAÇÕES PARA OS SERVIDORES DO QUADRO DE PESSOAL DO INSTITUTO DE SAÚDE DOS SERVIDORES DO ESTADO DO CEARÁ - ISSEC.",
+   "kind": "law",
+   "enacted": "2026-04-01",
+   "published": null,
+   "url": "https://www2.al.ce.gov.br/legislativo/ementario/lc380.htm",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "sources": [
+  {
+   "name": "ALECE: Lei Complementar 268/2021",
+   "url": "https://www2.al.ce.gov.br/legislativo/ementario/lc268.htm",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Assembleia Legislativa do Estado do Ceará (ALECE), ementário de Leis Complementares, www2.al.ce.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text (\"O texto desta Lei não substitui o publicado no Diário Oficial\"): only the Diário Oficial do Estado is authoritative.",
+   "notes": "ALECE official act page."
+  },
+  {
+   "name": "ALECE: Lei Complementar 380/2026",
+   "url": "https://www2.al.ce.gov.br/legislativo/ementario/lc380.htm",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Assembleia Legislativa do Estado do Ceará (ALECE), ementário de Leis Complementares, www2.al.ce.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text (\"O texto desta Lei não substitui o publicado no Diário Oficial\"): only the Diário Oficial do Estado is authoritative.",
+   "notes": "ALECE official act page."
+  }
+ ],
+ "acts": [
+  {
+   "slug": "lc-2021-268",
+   "short": "LC 268/2021",
+   "title": "Lei Complementar nº 268, de 10.12.2021 (CRIA GRATIFICAÇÕES PARA OS SERVIDORES DO QUADRO DE PESSOAL DO INSTITUTO DE SAÚDE DOS SERVIDORES DO ESTADO DO CEARÁ - ISSEC.)",
+   "url": "https://www2.al.ce.gov.br/legislativo/ementario/lc268.htm",
+   "first_law": "lc-2021-268",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-01-01",
+     "source_url": "https://www2.al.ce.gov.br/legislativo/ementario/lc268.htm",
+     "sha256": "212d2ea235d879476f40084f6395c3bc9250232b463652576908148b5d597574",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº268, de 10 de dezembro de 2021\nCRIA GRATIFICAÇÕES PARA OS SERVIDORES DO QUADRO DE PESSOAL DO INSTITUTO DE SAÚDE DOS SERVIDORES DO ESTADO DO CEARÁ - ISSEC.\nO GOVERNADOR DO ESTADO DO CEARÁ\nFaço saber que a Assembleia Legislativa decretou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1",
+       "kind": "article",
+       "text": "Art. 1.º Fica instituída a Gratificação de Desempenho em Serviços de Saúde - GDSS, devida aos servidores ativos ocupantes de cargos ou exercentes de funções do quadro de pessoal do Instituto de Saúde dos Servidores do Estado do Ceará - ISSEC, no percentual de 30% (trinta por cento) incidente sobre o vencimento básico, tendo por finalidade incentivar o aprimoramento e a eficiência na gestão dos serviços de saúde prestados aos servidores públicos estaduais.\n§ 1.º A GDSS será atribuída e terá seu valor definido em função do efetivo desempenho pelo servidor de suas atribuições em conformidade com o alcance de metas institucionais e metas individuais, as quais serão definidas em Portaria do Instituto de Saúde dos Servidores do Estado do Ceará - ISSEC.\n§ 2.º Do percentual previsto no caput, a título de GDSS, 50 (cinquenta) pontos percentuais serão conferidos em função do alcance de metas institucionais.\n§ 3.º A GDSS será regulamentada por Decreto, o qual será elaborado conforme diretrizes específicas da Secretaria do Planejamento e Gestão - SEPLAG, ficando o pagamento da gratificação condicionado à edição do referido instrumento, observado o disposto no §1.º.\n§ 4.º A gratificação de que trata o caput deste artigo será incorporada aos proventos da aposentadoria, conforme legislação específica.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2",
+       "kind": "article",
+       "text": "Art. 2.º A GDSS será percebida pelos servidores em efetivo exercício no Instituto de Saúde dos Servidores do Estado do Ceará - ISSEC ou quando designados para Procuradoria Geral do Estado ou removidos para o exercício de suas funções em órgão ou entidade do Poder Executivo Estadual, ressalvadas as demais exceções legalmente admitidas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3",
+       "kind": "article",
+       "text": "Art. 3.º Fica instituída a Gratificação por Encargo de Atividade Assistencial em Saúde - GEAAS aos servidores públicos ocupantes de cargos ou exercentes de funções pertencentes ao quadro de pessoal do Instituto de Saúde dos Servidores do Estado do Ceará - ISSEC, devida pelo exercício de atividades relevantes nas áreas assistenciais da saúde dos servidores públicos estaduais, nos seguintes valores:\nI - R$ 600,00 (seiscentos reais) aos servidores integrantes dos Grupos Ocupacionais de Atividades de Nível Superior - ANS;\nII - R$ 500,00 (quinhentos reais) aos servidores integrantes dos Grupos Ocupacionais de Atividades de Apoio Administrativo e Operacional - ADO.\n§ 1.º A gratificação de que trata o caput deste artigo será concedida por decreto do Poder Executivo.\n§ 2.º A percepção da GEAAS não é compatível com o recebimento da Gratificação por Encargo de Atividades do Sistema Socioeducativo, instituída no art. 5.º da Lei n.º 16.040, de 28 de junho de 2016 e da Gratificação por Encargo de Licitação, instituída no art. 5.º da Lei Complementar n.º 65, de 7 de janeiro de 2008.\n§ 3.º Os valores da GEAAS serão revistos na mesma data e no mesmo índice que a revisão geral da remuneração dos servidores civis do Poder Executivo do Estado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4",
+       "kind": "article",
+       "text": "Art. 4.º Fica instituída a Gratificação de Titulação aos servidores ativos ocupantes de cargos ou exercentes de funções integrantes do Grupo Ocupacional Atividades de Nível Superior - ANS, pertencentes ao quadro de pessoal do ISSEC, incidente sobre o vencimento básico nos seguintes percentuais:\nI - 15% (quinze por cento) para o servidor com título de especialização;\nII - 30% (trinta por cento) para o servidor com título de mestrado;\nIII - 60% (sessenta por cento) para o servidor com título de doutorado.\nParágrafo único. A concessão da gratificação de que trata este artigo não será cumulativa em razão da titulação do servidor.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5",
+       "kind": "article",
+       "text": "Art. 5.º Fica instituída a Gratificação de Incentivo Profissional aos servidores ativos ocupantes de cargos ou exercentes de funções integrantes do Grupo Ocupacional Atividades de Apoio Administrativo e Operacional - ADO, pertencentes ao quadro de pessoal do ISSEC, que concluírem curso de nível superior, no percentual de 30% (trinta por cento) incidente sobre o vencimento básico.\nParágrafo único. A concessão da gratificação de que trata este artigo não será cumulativa em razão da titulação do servidor.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6",
+       "kind": "article",
+       "text": "Art. 6.º As gratificações de que tratam esta Lei não serão consideradas para efeito de cálculo de outras gratificações, nem serão pagas cumulativamente com outras vantagens que venham a ser concedidas com a mesma finalidade.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7",
+       "kind": "article",
+       "text": "Art. 7.º Os servidores abrangidos por esta Lei, para incorporarem o incremento vencimental nela previsto em aposentadoria, na forma da legislação, deverão permanecer no serviço público estadual por, no mínimo, 5 (cinco) anos, a contar da publicação desta Lei, ressalvados os casos em que a inativação não seja voluntária.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8",
+       "kind": "article",
+       "text": "Art. 8.º As gratificações de que trata esta Lei serão efetivadas em 2 (duas) parcelas, sendo a primeira em janeiro de 2022 e a segunda em maio de 2022.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9",
+       "kind": "article",
+       "text": "Art. 9.º Os servidores que recebam remuneração com o acréscimo de Vantagem Pessoal Nominalmente Identificada - VPNI, decorrente de decisão judicial, terão o aumento remuneratório decorrente desta Lei deduzido do valor total da referida vantagem, assegurada a irredutibilidade remuneratória.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias próprias do ISSEC.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Esta Lei Complementar entra em vigor no dia 1.° de janeiro de 2022.\nPALÁCIO DA ABOLIÇÃO, DO GOVERNO DO ESTADO DO CEARÁ, em Fortaleza, 30 de dezembro de 2021.\nCamilo Sobreira de Santana\nGOVERNADOR DO ESTADO\n"
+      }
+     },
+     "note": "ALECE preserves the original article 3 incisos I and II in struck text.",
+     "correction": {
+      "reason": "Restore LC 268/2021 text before LC 380/2026 changed article 3 incisos I and II",
+      "in_force_basis": "LC 268/2021 article 11 expressly commences on 2022-01-01; ALECE preserves the replaced wording in strike-through."
+     }
+    },
+    {
+     "from": "2026-04-01",
+     "source_url": "https://www2.al.ce.gov.br/legislativo/ementario/lc268.htm",
+     "sha256": "212d2ea235d879476f40084f6395c3bc9250232b463652576908148b5d597574",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº268, de 10 de dezembro de 2021\nCRIA GRATIFICAÇÕES PARA OS SERVIDORES DO QUADRO DE PESSOAL DO INSTITUTO DE SAÚDE DOS SERVIDORES DO ESTADO DO CEARÁ - ISSEC.\nO GOVERNADOR DO ESTADO DO CEARÁ\nFaço saber que a Assembleia Legislativa decretou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1",
+       "kind": "article",
+       "text": "Art. 1.º Fica instituída a Gratificação de Desempenho em Serviços de Saúde - GDSS, devida aos servidores ativos ocupantes de cargos ou exercentes de funções do quadro de pessoal do Instituto de Saúde dos Servidores do Estado do Ceará - ISSEC, no percentual de 30% (trinta por cento) incidente sobre o vencimento básico, tendo por finalidade incentivar o aprimoramento e a eficiência na gestão dos serviços de saúde prestados aos servidores públicos estaduais.\n§ 1.º A GDSS será atribuída e terá seu valor definido em função do efetivo desempenho pelo servidor de suas atribuições em conformidade com o alcance de metas institucionais e metas individuais, as quais serão definidas em Portaria do Instituto de Saúde dos Servidores do Estado do Ceará - ISSEC.\n§ 2.º Do percentual previsto no caput, a título de GDSS, 50 (cinquenta) pontos percentuais serão conferidos em função do alcance de metas institucionais.\n§ 3.º A GDSS será regulamentada por Decreto, o qual será elaborado conforme diretrizes específicas da Secretaria do Planejamento e Gestão - SEPLAG, ficando o pagamento da gratificação condicionado à edição do referido instrumento, observado o disposto no §1.º.\n§ 4.º A gratificação de que trata o caput deste artigo será incorporada aos proventos da aposentadoria, conforme legislação específica.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2",
+       "kind": "article",
+       "text": "Art. 2.º A GDSS será percebida pelos servidores em efetivo exercício no Instituto de Saúde dos Servidores do Estado do Ceará - ISSEC ou quando designados para Procuradoria Geral do Estado ou removidos para o exercício de suas funções em órgão ou entidade do Poder Executivo Estadual, ressalvadas as demais exceções legalmente admitidas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3",
+       "kind": "article",
+       "text": "Art. 3.º Fica instituída a Gratificação por Encargo de Atividade Assistencial em Saúde - GEAAS aos servidores públicos ocupantes de cargos ou exercentes de funções pertencentes ao quadro de pessoal do Instituto de Saúde dos Servidores do Estado do Ceará - ISSEC, devida pelo exercício de atividades relevantes nas áreas assistenciais da saúde dos servidores públicos estaduais, nos seguintes valores:\nI - R$ 1.000,00 (mil reais) aos servidores integrantes dos Grupos Ocupacionais de Atividades de Nível Superior - ANS;\nII - R$ 1.150,00 (mil, cento e cinquenta reais) aos servidores integrantes dos Grupos Ocupacionais de Atividades de Apoio Administrativo e Operacional - ADO.\n§ 1.º A gratificação de que trata o caput deste artigo será concedida por decreto do Poder Executivo.\n§ 2.º A percepção da GEAAS não é compatível com o recebimento da Gratificação por Encargo de Atividades do Sistema Socioeducativo, instituída no art. 5.º da Lei n.º 16.040, de 28 de junho de 2016 e da Gratificação por Encargo de Licitação, instituída no art. 5.º da Lei Complementar n.º 65, de 7 de janeiro de 2008.\n§ 3.º Os valores da GEAAS serão revistos na mesma data e no mesmo índice que a revisão geral da remuneração dos servidores civis do Poder Executivo do Estado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4",
+       "kind": "article",
+       "text": "Art. 4.º Fica instituída a Gratificação de Titulação aos servidores ativos ocupantes de cargos ou exercentes de funções integrantes do Grupo Ocupacional Atividades de Nível Superior - ANS, pertencentes ao quadro de pessoal do ISSEC, incidente sobre o vencimento básico nos seguintes percentuais:\nI - 15% (quinze por cento) para o servidor com título de especialização;\nII - 30% (trinta por cento) para o servidor com título de mestrado;\nIII - 60% (sessenta por cento) para o servidor com título de doutorado.\nParágrafo único. A concessão da gratificação de que trata este artigo não será cumulativa em razão da titulação do servidor.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5",
+       "kind": "article",
+       "text": "Art. 5.º Fica instituída a Gratificação de Incentivo Profissional aos servidores ativos ocupantes de cargos ou exercentes de funções integrantes do Grupo Ocupacional Atividades de Apoio Administrativo e Operacional - ADO, pertencentes ao quadro de pessoal do ISSEC, que concluírem curso de nível superior, no percentual de 30% (trinta por cento) incidente sobre o vencimento básico.\nParágrafo único. A concessão da gratificação de que trata este artigo não será cumulativa em razão da titulação do servidor.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6",
+       "kind": "article",
+       "text": "Art. 6.º As gratificações de que tratam esta Lei não serão consideradas para efeito de cálculo de outras gratificações, nem serão pagas cumulativamente com outras vantagens que venham a ser concedidas com a mesma finalidade.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7",
+       "kind": "article",
+       "text": "Art. 7.º Os servidores abrangidos por esta Lei, para incorporarem o incremento vencimental nela previsto em aposentadoria, na forma da legislação, deverão permanecer no serviço público estadual por, no mínimo, 5 (cinco) anos, a contar da publicação desta Lei, ressalvados os casos em que a inativação não seja voluntária.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8",
+       "kind": "article",
+       "text": "Art. 8.º As gratificações de que trata esta Lei serão efetivadas em 2 (duas) parcelas, sendo a primeira em janeiro de 2022 e a segunda em maio de 2022.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9",
+       "kind": "article",
+       "text": "Art. 9.º Os servidores que recebam remuneração com o acréscimo de Vantagem Pessoal Nominalmente Identificada - VPNI, decorrente de decisão judicial, terão o aumento remuneratório decorrente desta Lei deduzido do valor total da referida vantagem, assegurada a irredutibilidade remuneratória.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias próprias do ISSEC.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Esta Lei Complementar entra em vigor no dia 1.° de janeiro de 2022.\nPALÁCIO DA ABOLIÇÃO, DO GOVERNO DO ESTADO DO CEARÁ, em Fortaleza, 30 de dezembro de 2021.\nCamilo Sobreira de Santana\nGOVERNADOR DO ESTADO\n"
+      }
+     },
+     "note": "LC 380/2026 article 1 changed article 3 incisos I and II; article 3 commenced on publication.",
+     "credits": {
+      "art-0003": [
+       "lc-2026-380"
+      ]
+     },
+     "correction": {
+      "reason": "Identify LC 380/2026 as the source of the published current wording",
+      "in_force_basis": "LC 380/2026 heading: D.O. 2026-04-01; article 3: effective on publication, with financial effects from 2026-06-01."
+     }
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  "LC 268/2021 article 11 gives 2022-01-01 as commencement; the enacted wording of article 3 incisos I and II is preserved in strike-through on ALECE's LC 268 page.",
+  "LC 380/2026 article 1 changes only article 3 incisos I and II; article 3 makes the law effective on its 2026-04-01 publication day and delays only financial effects until 2026-06-01.",
+  "All units except article 3 in the 2022 version equal the unchanged published current units; the 2026 version's units are byte-identical to that published version."
+ ],
+ "ai_use": [
+  "A model selected and reviewed the act. Both restored lines were extracted from ALECE's struck HTML; no model output is legal text."
+ ]
+}
