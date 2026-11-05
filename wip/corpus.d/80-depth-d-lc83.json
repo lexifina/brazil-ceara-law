@@ -1,0 +1,132 @@
+{
+ "corrects": "20-lc-02.json",
+ "sources": [
+  {
+   "name": "ALECE: LC 83/2009 and LC 134/2014",
+   "url": "https://www2.al.ce.gov.br/legislativo/ementario/lc83.htm",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Assembleia Legislativa do Estado do Ceará (ALECE), ementário de Leis Complementares, www2.al.ce.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text (\"O texto desta Lei não substitui o publicado no Diário Oficial\"): only the Diário Oficial do Estado is authoritative.",
+   "notes": "LC 83 article 2 original wording and repeal; LC 134 articles 49 and 50."
+  }
+ ],
+ "laws": {
+  "lc-2014-134": {
+   "label": "Lei Complementar nº 134, de 07.04.2014",
+   "title": "Altera dispositivos da Lei Complementar nº 58, de 31 de março de 2006",
+   "kind": "law",
+   "enacted": "2014-04-07",
+   "published": "2014-04-07",
+   "url": "https://www2.al.ce.gov.br/legislativo/ementario/lc134.htm",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2009-083",
+   "short": "LC 83/2009",
+   "title": "Lei Complementar nº 83, de 08.12.2009 (DISPÕE SOBRE A COMISSÃO CENTRAL DE DESAPROPRIAÇÕES E PERÍCIAS, DA ESTRUTURA ORGANIZACIONAL DA PROCURADORIA GERAL DO ESTADO, E DÁ OUTRAS PROVIDẼNCIAS.)",
+   "url": "https://www2.al.ce.gov.br/legislativo/ementario/lc83.htm",
+   "first_law": "lc-2009-083",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2009-12-11",
+     "source_url": "https://www2.al.ce.gov.br/legislativo/ementario/lc83.htm",
+     "sha256": "a9999a7633fc7ad97881b72035aa00824392b8688bbac839bfc4c0e12fb542cc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 83, DE 08.12.09 (D.O. DE 11.12.09)\nDISPÕE SOBRE A COMISSÃO CENTRAL DE DESAPROPRIAÇÕES E PERÍCIAS, DA ESTRUTURA ORGANIZACIONAL DA PROCURADORIA GERAL DO ESTADO, E DÁ OUTRAS PROVIDẼNCIAS.\nO GOVERNADOR DO ESTADO DO CEARÁ\nFaço saber que a Assembleia Legislativa decretou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 43 da Lei Complementar nº 58, de 31 de março de 2006, passar a ter a seguinte redação:\n\"Art. 43. A Comissão Central de Desapropriações e Perícias - CCDP, integra a estrutura organizacional da Procuradoria do Patrimônio e Meio Ambiente, da Procuradoria Geral do Estado, com competência para promover os atos executórios relativos às desapropriações decretadas de interesse da Administração Pública direta, autárquica e fundacional do Estado do Ceará, e realizar ou acompanhar perícias em bens móveis e imóveis urbanos e rurais.\n§ 1º A Comissão Central de Desapropriação e Perícias é composta de:\nI - 1 (um) Presidente, que será o Procurador-Chefe da Procuradoria do Patrimônio e Meio Ambiente;\nII - 1 (um) Vice-Presidente, e;\nIII - até 10 (dez) membros, designados dentre servidores estaduais.\n§ 2º O Presidente da Comissão Central de Desapropriações e Perícias poderá ser um Procurador do Estado, em exercício na Procuradoria do Patrimônio e Meio Ambiente, designado pelo Procurador Geral do Estado.\n§ 3º Aos componentes da Comissão Central de Desapropriações e Perícias poderá ser concedida gratificação por encargos de desapropriações ou perícias, no valor de R$ 1.687,47 (um mil, seiscentos e oitenta e sete reais e quarenta e sete centavos), que será paga proporcionalmente aos dias de efetivo exercício, sem prejuízo dos vencimentos, salários, diretos e vantagens inerentes aos cargos, funções ou empregos de origem.\n§ 4º A gratificação prevista no § 3º será revista exclusivamente na mesma data e no mesmo índice da revisão geral dos servidores públicos do Estado do Ceará, não podendo servir de base e nem computada para o cálculo de qualquer vantagem ou acréscimo financeiro, não sendo incorporada para qualquer fim, inclusive aposentadoria.\n§ 5º O cargo de provimento em comissão de Vice-Presidente da Comissão Central de Desapropriações e Perícias, de livre nomeação pelo Governador do Estado, preferencialmente dentre profissionais de nível superior inscritos no Conselho Regional de Engenharia, Arquitetura e Agronomia - CREA, corresponde à simbologia DNS-3, podendo seu ocupante perceber cumulativamente a gratificação prevista no § 3º.\n§ 6º Poderão ser constituídos Grupos de Trabalho responsáveis pelas atividades necessárias à organização, execução e acompanhamento de desapropriações de maior complexidade e extensão, vinculados à Comissão Central de Desapropriações e Perícias, a serem compostos por servidores estaduais, ocupantes de cargos efetivos ou em comissão, funções ou empregos.\n§ 7º Os servidores designados para os fins do § 6º permanecerão lotados no seu órgão ou entidade de origem, e exercerão suas atividades no Grupo de Trabalho para o qual foram designados, com ou sem prejuízo das atividades de seu cargo efetivo, função ou emprego, conforme disposto no Decreto de designação.\n§ 8º Os servidores designados para fins do § 6º, se titulares de cargos em comissão, permanecerão lotados no seu órgão ou entidade de origem, e exercerão suas atividades no Grupo de Trabalho sem prejuízo das atividades de seu cargo em comissão.\n§ 9º Aos servidores designados na forma do § 6º poderá ser paga a gratificação prevista no §3º, sendo vedada a percepção cumulativa dessa mesma gratificação.\n§ 10. A gratificação por encargos de licitação ou perícia deverá ser concedida por Decreto do Governador do Estado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O funcionamento da Comissão Central de Desapropriações e Perícias - CCDP, será disciplinado por ato de Procurador-Geral do Estado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam criados 2 (dois) cargos de provimento em comissão, da estrutura organizacional da Procuradoria Geral do Estado, sendo 1 (um) de simbologia DAS-1 e 1 (um) de simbologia DNS-3.\nParágrafo único. Os cargos de provimento em comissão de simbologia DAS-4, da estrutura organizacional da Procuradoria Geral do Estado, passam a ser vinculados à Coordenadoria Administrativo Financeira do órgão.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução da presente Lei correrão por conta de dotações orçamentárias da Procuradoria Geral do Estado, ressalvado para o pagamento da gratificação por encargos de desapropriações ou perícias, que correrão à conta do órgão ou entidade de lotação do servidor.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Revogam-se as disposições em contrário.\nPALÁCIO IRACEMA, DO GOVERNO DO ESTADO DO CEARÁ, em Fortaleza, 08 de dezembro de 2009.\nCid Ferreira Gomes\nGOVERNADOR DO ESTADO DO CEARÁ\nIniciativa: Poder Executivo\n"
+      }
+     },
+     "note": "As-enacted wording: ALECE preserves Article 2 struck through; the other provisions match its current page."
+    },
+    {
+     "from": "2014-04-22",
+     "source_url": "https://www2.al.ce.gov.br/legislativo/ementario/lc83.htm",
+     "sha256": "a9999a7633fc7ad97881b72035aa00824392b8688bbac839bfc4c0e12fb542cc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 83, DE 08.12.09 (D.O. DE 11.12.09)\nDISPÕE SOBRE A COMISSÃO CENTRAL DE DESAPROPRIAÇÕES E PERÍCIAS, DA ESTRUTURA ORGANIZACIONAL DA PROCURADORIA GERAL DO ESTADO, E DÁ OUTRAS PROVIDẼNCIAS.\nO GOVERNADOR DO ESTADO DO CEARÁ\nFaço saber que a Assembleia Legislativa decretou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 43 da Lei Complementar nº 58, de 31 de março de 2006, passar a ter a seguinte redação:\n\"Art. 43. A Comissão Central de Desapropriações e Perícias - CCDP, integra a estrutura organizacional da Procuradoria do Patrimônio e Meio Ambiente, da Procuradoria Geral do Estado, com competência para promover os atos executórios relativos às desapropriações decretadas de interesse da Administração Pública direta, autárquica e fundacional do Estado do Ceará, e realizar ou acompanhar perícias em bens móveis e imóveis urbanos e rurais.\n§ 1º A Comissão Central de Desapropriação e Perícias é composta de:\nI - 1 (um) Presidente, que será o Procurador-Chefe da Procuradoria do Patrimônio e Meio Ambiente;\nII - 1 (um) Vice-Presidente, e;\nIII - até 10 (dez) membros, designados dentre servidores estaduais.\n§ 2º O Presidente da Comissão Central de Desapropriações e Perícias poderá ser um Procurador do Estado, em exercício na Procuradoria do Patrimônio e Meio Ambiente, designado pelo Procurador Geral do Estado.\n§ 3º Aos componentes da Comissão Central de Desapropriações e Perícias poderá ser concedida gratificação por encargos de desapropriações ou perícias, no valor de R$ 1.687,47 (um mil, seiscentos e oitenta e sete reais e quarenta e sete centavos), que será paga proporcionalmente aos dias de efetivo exercício, sem prejuízo dos vencimentos, salários, diretos e vantagens inerentes aos cargos, funções ou empregos de origem.\n§ 4º A gratificação prevista no § 3º será revista exclusivamente na mesma data e no mesmo índice da revisão geral dos servidores públicos do Estado do Ceará, não podendo servir de base e nem computada para o cálculo de qualquer vantagem ou acréscimo financeiro, não sendo incorporada para qualquer fim, inclusive aposentadoria.\n§ 5º O cargo de provimento em comissão de Vice-Presidente da Comissão Central de Desapropriações e Perícias, de livre nomeação pelo Governador do Estado, preferencialmente dentre profissionais de nível superior inscritos no Conselho Regional de Engenharia, Arquitetura e Agronomia - CREA, corresponde à simbologia DNS-3, podendo seu ocupante perceber cumulativamente a gratificação prevista no § 3º.\n§ 6º Poderão ser constituídos Grupos de Trabalho responsáveis pelas atividades necessárias à organização, execução e acompanhamento de desapropriações de maior complexidade e extensão, vinculados à Comissão Central de Desapropriações e Perícias, a serem compostos por servidores estaduais, ocupantes de cargos efetivos ou em comissão, funções ou empregos.\n§ 7º Os servidores designados para os fins do § 6º permanecerão lotados no seu órgão ou entidade de origem, e exercerão suas atividades no Grupo de Trabalho para o qual foram designados, com ou sem prejuízo das atividades de seu cargo efetivo, função ou emprego, conforme disposto no Decreto de designação.\n§ 8º Os servidores designados para fins do § 6º, se titulares de cargos em comissão, permanecerão lotados no seu órgão ou entidade de origem, e exercerão suas atividades no Grupo de Trabalho sem prejuízo das atividades de seu cargo em comissão.\n§ 9º Aos servidores designados na forma do § 6º poderá ser paga a gratificação prevista no §3º, sendo vedada a percepção cumulativa dessa mesma gratificação.\n§ 10. A gratificação por encargos de licitação ou perícia deverá ser concedida por Decreto do Governador do Estado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam criados 2 (dois) cargos de provimento em comissão, da estrutura organizacional da Procuradoria Geral do Estado, sendo 1 (um) de simbologia DAS-1 e 1 (um) de simbologia DNS-3.\nParágrafo único. Os cargos de provimento em comissão de simbologia DAS-4, da estrutura organizacional da Procuradoria Geral do Estado, passam a ser vinculados à Coordenadoria Administrativo Financeira do órgão.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução da presente Lei correrão por conta de dotações orçamentárias da Procuradoria Geral do Estado, ressalvado para o pagamento da gratificação por encargos de desapropriações ou perícias, que correrão à conta do órgão ou entidade de lotação do servidor.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Revogam-se as disposições em contrário.\nPALÁCIO IRACEMA, DO GOVERNO DO ESTADO DO CEARÁ, em Fortaleza, 08 de dezembro de 2009.\nCid Ferreira Gomes\nGOVERNADOR DO ESTADO DO CEARÁ\nIniciativa: Poder Executivo\n"
+      }
+     },
+     "credits": {
+      "art-0002": [
+       "lc-2014-134"
+      ]
+     },
+     "note": "LC 134/2014 article 50 repeals Article 2; article 49 sets effect 15 days after 2014-04-07 publication."
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  "LC 83/2009 was published in the Diário Oficial on 2009-12-11 and article 5 makes it effective on publication.",
+  "ALECE keeps the original LC 83 article 2 struck through. Its exact source wording is restored for the enacted version; all other units equal the unchanged published corpus.",
+  "LC 134/2014 was published on 2014-04-07; article 50 expressly repeals LC 83 article 2, and article 49 makes that repeal effective 15 days after publication, 2014-04-22.",
+  "This correction changes a past date and restores an earlier version; the current text is unchanged."
+ ],
+ "ai_use": [
+  "A model selected the act and reviewed source clauses; no model output supplies law text or dates."
+ ]
+}
