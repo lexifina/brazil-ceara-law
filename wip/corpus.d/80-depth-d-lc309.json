@@ -538,7 +538,11 @@
        "lc-2025-349"
       ]
      },
-     "note": "LC 349/2025 article 1 repeals article 35 paragraph 5; article 2 makes it effective on publication."
+     "note": "LC 349/2025 article 1 repeals article 35 paragraph 5; article 2 makes it effective on publication.",
+     "correction": {
+      "reason": "Restore current text after LC 349 repealed article 35 paragraph 5",
+      "in_force_basis": "LC 349/2025 heading: D.O. 14.02.25; article 2: effective on publication; article 1 repeals LC 309 article 35 paragraph 5."
+     }
     }
    ]
   }
