@@ -1,0 +1,21 @@
+{
+ "corpus": "br/ceara/acts",
+ "path": "brazil/ceara/acts",
+ "acts": 345,
+ "future_branch": "futuro",
+ "publisher": "Assembleia Legislativa do Estado do Ceará (ALECE)",
+ "name": "Ceará",
+ "code": "BR-CE",
+ "language": "pt",
+ "coverage": "345 acts, 349 dated versions from 1960-02-05 to 2026-07-16",
+ "history": "in-force",
+ "history_from": "1960-02-05",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Assembleia Legislativa do Estado do Ceará (ALECE).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
